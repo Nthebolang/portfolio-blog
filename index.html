@@ -1,30 +1,219 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Portfolio &amp; blog · Neo Megan Nthebolang</title><link rel="stylesheet" href="style.css">
-<body id="home"><header><a class="brand" href="index.html">Neo Megan Nthebolang</a>
-<nav><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#blog">Blog</a></nav>
-<a class="btn" href="#contact">Let’s talk</a></header>
-<main><section class="hero">
-<div class="copy"><small><i></i> Learning & building</small>
-<p>Hi, I’m</p><h1>Neo Megan Nthebolang</h1><strong>Business Computing Student & Developer</strong><p>I build software, explore data and enjoy finding practical ways to make technology work better for people. This is where I share what I’m building and learning along the way.</p>
-<div class="actions"><a class="btn" href="#about">About me</a><a class="btn outline" href="#blog">Read blog</a></div>
-<div class="strip"><span>C#</span><span>ASP.NET Core</span><span>SQL</span><span>Power BI</span><span>Git</span></div></div>
-<div class="art"><div class="sun"></div><img src="blog-portrait.svg" alt="Portrait of Neo Megan Nthebolang"><b>Software Development</b><b>Business Intelligence</b><b>Networking</b></div></section>
-<div class="bar" id="blog"><h2>Latest posts</h2><select aria-label="Filter by topic"><option value="">All topics</option><option>Career &amp; Learning</option><option>Software Development</option><option>Business Intelligence</option></select></div><a class="post" href="post-ict-placement.html" data-topic="Career &amp; Learning"><time>Dec 20, 2026</time><div><h3>What ICT support looks like in practice</h3><span>A look at the practical technical skills I developed during my university ICT work placement.</span></div><b>↗</b></a><a class="post" href="post-mediclinictrack.html" data-topic="Software Development"><time>Dec 20, 2026</time><div><h3>Building MediClinicTrack</h3><span>My university software project explores how technology can make managing clinic appointments and day-to-day workflows simpler.</span></div><b>↗</b></a><a class="post" href="post-pula-bank-bi.html" data-topic="Business Intelligence"><time>Dec 20, 2026</time><div><h3>Exploring customer churn with Power BI</h3><span>A university business intelligence project about understanding why customers leave a hypothetical Botswana bank and how data can support better decisions.</span></div><b>↗</b></a>
-<div class="grid"><section id="about"><h2>About me</h2><p>Hey, I'm Neo!</p>
-<p>I'm a Business Computing student from Botswana with a passion for technology, creativity and continuous learning. I enjoy developing software, exploring new ideas and finding ways to use technology to solve everyday problems.</p>
-<p>My interests range from application development and database design to business intelligence and IT support. Through university projects and my ICT work placement, I've had opportunities to put what I learn into practice and explore how technology can make everyday tasks easier.</p>
-<p>Beyond technology, I'm someone who is still figuring life out, discovering new interests, making mistakes and growing through different experiences.</p>
-<p>I created this blog as my little corner of the internet where I can share my thoughts, experiences, lessons, opinions and things that genuinely interest me. From university life and career development to personal growth and random everyday discoveries, this space is a reflection of who I am and who I'm becoming.</p>
-<p>I don't have everything figured out, and that's part of the journey.</p>
-<p>Welcome to my world!</p></section>
-<section id="skills"><h2>Skills & tools</h2><small>C#</small><small>ASP.NET Core MVC</small><small>SQL Server</small><small>Entity Framework Core</small><small>Power BI</small><small>HTML &amp; CSS</small><small>Bootstrap</small><small>Git &amp; GitHub</small><small>.NET MAUI</small><small>Networking</small><small>IT Support</small><small>Systems Analysis</small><small>Excel</small></section></div>
-<section id="projects"><h2>Projects</h2><div class="grid"><div><h3>MediClinicTrack</h3><p>A role-based ASP.NET Core MVC clinic management system designed to support appointment booking, rescheduling, patient administration and reporting.</p></div><div><h3>Pula Bank BI Dashboard</h3><p>A Power BI university project exploring customer churn, complaints, transactions, customer activity and retention campaigns for a hypothetical Botswana bank.</p></div><div><h3>TicketFlow</h3><p>An IT helpdesk system concept for recording, assigning and tracking support requests, with dashboards and service-level monitoring.</p></div><div><h3>DriveBots</h3><p>An ASP.NET Core MVC licensing portal with account registration, role-based access and appointment booking.</p></div><div><h3>FastLane Hypermarket</h3><p>A web-based retail management project with inventory tracking and different dashboards for staff, customers and administrators.</p></div><div><h3>MobiShield</h3><p>A .NET MAUI mobile application concept focused on identifying potential mobile money scams.</p></div><div><h3>ProConnect</h3><p>A C# Windows Forms service-booking project with ratings and a multi-document interface.</p></div></div></section>
-<section id="education"><h2>Education</h2><p>BSc (Hons) Applied Business Computing, Botswana Accountancy College — University of Sunderland programme. My studies bring together software development, databases, networking, systems analysis and business intelligence.</p>
-<p>CCNA 1</p></section>
-<section id="experience"><h2>Experience & activities</h2><div class="grid"><div><h3>ICT Work Placement</h3><p>Gained practical experience in an ICT department through user support, printer troubleshooting, Active Directory password resets, connectivity troubleshooting and meeting-room technology support.</p></div></div></section></main><footer id="contact"><h2>Get in touch</h2><a href="mailto:megannthebolang@gmail.com">megannthebolang@gmail.com ↗</a><a class="btn" href="https://wa.me/26774443806"
-   target="_blank" rel="noopener noreferrer">
-   Chat on WhatsApp
-</a><a href="#home">Back to top ↑</a></footer>
-<script>
-const filter=document.querySelector('select')
-if(filter)filter.onchange=()=>document.querySelectorAll('.post').forEach(row=>row.hidden=!!filter.value&&row.dataset.topic!==filter.value)
-</script></body></html>
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Neo Megan Nthebolang | Developer Portfolio &amp; Blog</title>
+        <meta name="description" content="Explore Neo Megan Nthebolang’s developer portfolio and blog about Business Computing, C#, ASP.NET Core, Power BI, projects and ICT experience.">
+        <meta name="robots" content="index, follow, max-image-preview:large">
+        <link rel="canonical" href="https://nthebolang.github.io/portfolio-blog/">
+        <meta property="og:type" content="website">
+        <meta property="og:site_name" content="Neo Megan Nthebolang">
+        <meta property="og:title" content="Neo Megan Nthebolang | Developer Portfolio &amp; Blog">
+        <meta property="og:description" content="Explore Neo Megan Nthebolang’s developer portfolio and blog about Business Computing, C#, ASP.NET Core, Power BI, projects and ICT experience.">
+        <meta property="og:url" content="https://nthebolang.github.io/portfolio-blog/">
+        <meta property="og:image" content="https://nthebolang.github.io/portfolio-blog/social-preview.png">
+        <meta property="og:image:alt" content="Portfolio portrait">
+        <meta name="twitter:card" content="summary">
+        <meta name="twitter:title" content="Neo Megan Nthebolang | Developer Portfolio &amp; Blog">
+        <meta name="twitter:description" content="Explore Neo Megan Nthebolang’s developer portfolio and blog about Business Computing, C#, ASP.NET Core, Power BI, projects and ICT experience.">
+        <meta name="twitter:image" content="https://nthebolang.github.io/portfolio-blog/social-preview.png">
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","name":"Neo Megan Nthebolang | 
+            Developer Portfolio & Blog","url":"https://nthebolang.github.io/portfolio-blog/",
+            "description":"Explore Neo Megan Nthebolang’s developer portfolio and blog about Business Computing, 
+            C#, ASP.NET Core, Power BI, projects and ICT experience.","mainEntity":{"@type":"Person",
+            "name":"Neo Megan Nthebolang","url":"https://nthebolang.github.io/portfolio-blog/",
+            "jobTitle":"Business Computing Student & Developer","sameAs":["https://www.linkedin.com/in/neo-nthebolang-87038a274/","
+            https://github.com/Nthebolang"]}}
+        </script>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body id="home">
+        <header>
+            <a class="brand" href="index.html">Neo Megan Nthebolang</a>
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#education">Education</a>
+                <a href="#blog">Blog</a>
+            </nav>
+            <a class="btn" href="#contact">Let’s talk</a>
+        </header>
+        <main>
+            <section class="hero">
+                <div class="copy">
+                    <small><i></i> Learning & building</small>
+                    <p>Hi, I’m</p>
+                    <h1>Neo Megan Nthebolang</h1>
+                    <strong>Business Computing Student & Developer</strong>
+                    <p>I build software, explore data and enjoy finding practical ways to make technology work better for people. 
+                        This is where I share what I’m building and learning along the way.
+                    </p>
+                    <div class="actions">
+                        <a class="btn" href="#about">About me</a>
+                        <a class="btn outline" href="#blog">Read blog</a>
+                    </div>
+                    <div class="strip">
+                        <span>C#</span>
+                        <span>ASP.NET Core</span>
+                        <span>SQL</span>
+                        <span>Power BI</span>
+                        <span>Git</span>
+                    </div>
+                </div>
+                <div class="art">
+                    <div class="sun"></div>
+                    <img src="blog-portrait.svg" alt="Portrait of Neo Megan Nthebolang">
+                    <b>Software Development</b>
+                    <b>Business Intelligence</b>
+                    <b>Networking</b>
+                </div>
+            </section>
+            <div class="bar" id="blog">
+                <h2>Latest posts</h2>
+                <select aria-label="Filter by topic">
+                    <option value="">All topics</option>
+                    <option>Career &amp; Learning</option>
+                    <option>Software Development</option>
+                    <option>Business Intelligence</option>
+                </select>
+            </div>
+            <a class="post" href="post-ict-placement.html" data-topic="Career &amp; Learning">
+                <time>Dec 20, 2026</time>
+                <div>
+                    <h3>What ICT support looks like in practice</h3>
+                    <span>A look at the practical technical skills I developed during my university ICT work placement.</span>
+                </div> 
+            </a>
+            <!--<a class="post" href="post-mediclinictrack.html" data-topic="Software Development">
+                <time>Dec 20, 2026</time>
+                <div>
+                    <h3>Building MediClinicTrack</h3>
+                    <span>My university software project explores how technology can make managing clinic appointments and 
+                        day-to-day workflows simpler.
+                    </span>
+                </div>
+            </a>
+            <a class="post" href="post-pula-bank-bi.html" data-topic="Business Intelligence">
+                <time>Dec 20, 2026</time>
+                <div>
+                    <h3>Exploring customer churn with Power BI</h3>
+                    <span>A university business intelligence project about understanding why customers leave a hypothetical 
+                        Botswana bank and how data can support better decisions.
+                    </span>
+                </div>
+            </a>-->
+            <div class="grid">
+                <section id="about">
+                    <h2>About me</h2>
+                    <p>Hey, I'm Neo!</p>
+                    <p>I'm a Business Computing student from Botswana with a passion for technology, creativity and continuous learning. 
+                        I enjoy developing software, exploring new ideas and finding ways to use technology to solve everyday problems.
+                    </p>
+                    <p>My interests range from application development and database design to business intelligence and IT support. 
+                        Through university projects, vibe coding and my ICT work placement, I've had opportunities to put what I learn into 
+                        practice and explore how technology can make everyday tasks easier.
+                    </p>
+                    <p>Beyond technology, I'm someone who is still figuring life out, discovering new interests, making mistakes and growing 
+                        through different experiences.
+                    </p>
+                    <p>I created this blog as my little corner of the internet where I can share my thoughts, experiences, lessons, opinions 
+                        and things that genuinely interest me. From university life and career development to personal growth and random everyday 
+                        discoveries, this space is a reflection of who I am and who I'm becoming.
+                    </p>
+                    <p>I don't have everything figured out, and that's part of the journey.</p>
+                    <p>Welcome to my world!</p>
+                </section>
+                <section id="skills">
+                    <h2>Skills & tools</h2>
+                    <small>C#</small>
+                    <small>ASP.NET Core MVC</small>
+                    <small>SQL Server</small>
+                    <small>Entity Framework Core</small>
+                    <small>Power BI</small>
+                    <small>HTML &amp; CSS</small>
+                    <small>Bootstrap</small>
+                    <small>Git &amp; GitHub</small>
+                    <small>.NET MAUI</small>
+                    <small>Networking</small>
+                    <small>IT Support</small>
+                    <small>Systems Analysis</small>
+                    <small>Excel</small>
+                </section>
+            </div>
+            <section id="projects">
+                <h2>Projects</h2>
+                <div class="grid">
+                    <!--<div>
+                        <h3>MediClinicTrack</h3>
+                        <p>A role-based ASP.NET Core MVC clinic management system designed to support appointment booking, rescheduling, 
+                            patient administration and reporting.
+                        </p>
+                    </div>
+                    <div>
+                        <h3>Pula Bank BI Dashboard</h3>
+                        <p>A Power BI university project exploring customer churn, complaints, transactions, customer activity and retention 
+                            campaigns for a hypothetical Botswana bank.
+                        </p>
+                    </div>-->
+                    <div>
+                        <h3>TicketFlow</h3>
+                        <p>An IT helpdesk system concept for recording, assigning and tracking support requests, with dashboards and service-level 
+                            monitoring.
+                        </p>
+                    </div>
+                    <div>
+                        <h3>DriveBots</h3>
+                        <p>An ASP.NET Core MVC licensing portal with account registration, role-based access and appointment booking.</p>
+                    </div>
+                    <div>
+                        <h3>FastLane Hypermarket</h3>
+                        <p>A web-based retail management project with inventory tracking and different dashboards for staff, customers and 
+                            administrators.
+                        </p>
+                    </div>
+                    <div>
+                        <h3>MobiShield</h3>
+                        <p>A .NET MAUI mobile application concept focused on identifying potential mobile money scams.</p>
+                    </div>
+                    <div>
+                        <h3>ProConnect</h3>
+                        <p>A C# Windows Forms service-booking project with ratings and a multi-document interface.</p>
+                    </div>
+                </div>
+            </section>
+            <section id="education">
+                <h2>Education</h2>
+                <p>BSc (Hons) Applied Business Computing, Botswana Accountancy College — University of Sunderland programme. 
+                    My studies bring together software development, databases, networking, systems analysis and business intelligence.
+                </p>
+            </section>
+            <section id="experience">
+                <h2>Experience & activities</h2>
+                <div class="grid">
+                    <div>
+                        <h3>ICT Work Placement</h3>
+                        <p>Gained practical experience in an ICT department through user support, printer troubleshooting, Active Directory 
+                            password resets, connectivity troubleshooting and meeting-room technology support.
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer id="contact">
+            <h2>Get in touch</h2>
+            <div class="contact-links">
+                <a href="mailto:megannthebolang@gmail.com">megannthebolang@gmail.com ↗</a>
+                <a href="https://www.linkedin.com/in/neo-nthebolang-87038a274/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                <a href="https://github.com/Nthebolang" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <a href="https://wa.me/26774443806">WhatsApp</a>
+            </div><a href="#home">Back to top ↑</a>
+        </footer>
+        <script>
+        const filter=document.querySelector('select')
+        if(filter)filter.onchange=()=>document.querySelectorAll('.post').forEach(row=>row.hidden=!!filter.value&&row.dataset.topic!==filter.value)
+        </script>
+    </body> 
+</html>
