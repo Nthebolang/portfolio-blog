@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460">
+<defs>
+<linearGradient id="j"><stop stop-color="#59617b"/><stop offset=".25" stop-color="#262937"/><stop offset=".75" stop-color="#12131d"/><stop offset="1" stop-color="#39303b"/></linearGradient>
+<linearGradient id="s" x2=".8" y2=".6"><stop stop-color="#ffd095"/><stop offset="1" stop-color="#bf643e"/></linearGradient>
+</defs>
+<g stroke="#100f19" stroke-width="5" stroke-linejoin="round">
+<path fill="url(#j)" d="M4 460L24 343Q30 307 105 284Q76 221 178 221Q327 203 301 282Q370 302 378 347L399 460"/>
+<path fill="#101019" d="M109 267Q182 233 293 261L207 411Z"/>
+<path fill="#ae5235" d="M156 193L154 273Q190 315 237 272L241 188Z"/>
+<path fill="#64302a" stroke="none" d="M155 205L157 263Q212 271 241 223Z"/>
+<path fill="url(#s)" d="M123 128Q89 101 100 155Q106 179 128 177Q141 228 184 243Q217 251 258 187Q281 133 253 72L135 68Z"/>
+<path fill="#171622" d="M122 149L104 104Q77 79 105 53L91 52Q116 24 150 27Q159 6 200 19Q249 3 267 40Q304 56 273 105L250 74Q208 111 163 99L183 81Q163 94 141 99L134 149Z"/>
+<path fill="none" stroke="#3f3e52" stroke-width="7" stroke-linecap="round" d="M111 74Q137 44 178 44M172 69Q218 65 239 38"/>
+<g fill="#382331" fill-opacity=".22" stroke-width="7"><rect x="130" y="124" width="65" height="45" rx="17"/><rect x="211" y="124" width="55" height="45" rx="17"/></g>
+<path fill="none" stroke-linecap="round" d="M195 138Q203 134 211 138M204 150L209 178L197 181M177 198Q191 207 208 197M145 113L175 110M224 111L247 115"/>
+<ellipse cx="166" cy="145" rx="3" ry="6"/><ellipse cx="234" cy="145" rx="3" ry="6"/>
+<path fill="#181924" d="M108 280L153 259L210 332L248 257L296 281L232 460H166Z"/>
+<path fill="url(#j)" d="M71 460L65 363M334 460L337 365M104 282L205 366L297 279M205 366V460"/>
+<path stroke="#f1a047" stroke-linecap="round" d="M151 326L145 402M259 326L266 395"/>
+<path stroke="#ffa542" fill="none" d="M305 287Q372 310 375 345L390 435M260 34Q296 52 276 93"/>
+<path stroke="#ffb556" stroke-width="7" fill="none" d="M284 369l-11 10 11 10m15-20 11 10-11 10"/>
+</g></svg>
